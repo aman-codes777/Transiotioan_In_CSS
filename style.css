@@ -1,0 +1,20 @@
+.box {
+    height: 400px;
+    width: 400px;
+    background-color: beige;
+    border: 2px solid black;
+    margin: 10px;
+    /* transition-property: all;
+    transition-duration: 4s;
+    transition-delay: 1s;
+    transition-timing-function: linear;
+/* Multiple Property...... */
+    transition: width: 3s height: 2s;
+}
+
+.box:hover {
+    height: 900px;
+    width: 1800px;
+    cursor: pointer;
+    background-color: orange;
+}
